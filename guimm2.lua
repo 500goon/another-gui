@@ -810,7 +810,7 @@ local createLibrary = function()
         end
         return Xo
     end
-   K.logo = "rbxassetid://115538812368983"
+   ImageLabel.Image = "rbxassetid://115503572605736"
     local Xo = a("ScreenGui", {Name = B(), IgnoreGuiInset = true, ResetOnSpawn = false, ZIndexBehavior = Enum.ZIndexBehavior.Sibling, DisplayOrder = 1000})
     if r ~= A then
         pcall(c, Xo)
@@ -9473,7 +9473,7 @@ local createLibrary = function()
                 if not (K.alive) then
                     return
                 end
-                s = vo({"logous.png", "assets/logous.png", "shitaroebet/logous.png"})
+                s = "rbxassetid://115538812368983"
                 if type(s) == "string" then
                     if s ~= "" then
                         break
@@ -9503,6 +9503,5 @@ local createLibrary = function()
 end)()
 end
 return createLibrary()
-
 
 

@@ -9473,7 +9473,7 @@ local createLibrary = function()
                 if not (K.alive) then
                     return
                 end
-                K.logo = "rbxassetid://115538812368983"
+                ImageLabel.Image = "rbxassetid://115538812368983"
                 if type(s) == "string" then
                     if s ~= "" then
                         break

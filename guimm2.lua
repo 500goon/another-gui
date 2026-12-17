@@ -810,7 +810,7 @@ local createLibrary = function()
         end
         return Xo
     end
-    K.logo = "rbxthumb://type=Asset&id=129136994946261&w=420&h=420"
+    K.logo = "rbxthumb://type=Asset&id=121103405753430&w=420&h=420"
     local Xo = a("ScreenGui", {Name = B(), IgnoreGuiInset = true, ResetOnSpawn = false, ZIndexBehavior = Enum.ZIndexBehavior.Sibling, DisplayOrder = 1000})
     if r ~= A then
         pcall(c, Xo)
